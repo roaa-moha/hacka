@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@font-face {
+    font-family: 'Tajawal';
+    src: url('../fonts/Tajawal-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    --font-sans: 'Tajawal', ui-sans-serif, system-ui, sans-serif;
+    --font-tajawal: 'Tajawal', sans-serif;
+
+    --color-primary: #4361EE;
+    --color-primary-hover: #3451D1;
+    --color-secondary: #8338EC;
+    --color-accent: #2EC4B6;
+    --color-dark: #14213D;
+
+    --color-background: #F7F8FC;
+    --color-surface: #FFFFFF;
+
+    --color-text-primary: #14213D;
+    --color-text-secondary: #64748B;
+
+    --color-border: #E5E7EF;
+
+    --color-success: #16A34A;
+    --color-warning: #F59E0B;
+    --color-error: #DC2626;
+    --color-info: #2563EB;
+}
